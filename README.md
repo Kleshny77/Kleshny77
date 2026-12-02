@@ -7,9 +7,9 @@
   <img src="./assets/tiles/swift.png" width="72" alt="Swift">
   <img src="./assets/tiles/swiftui.png" width="72" alt="SwiftUI">
   <img src="./assets/tiles/uikit.png" width="72" alt="UIKit">
-  <img src="./assets/tiles/swift-concurrency.png" width="127" alt="Swift Concurrency">
-  <img src="./assets/tiles/xcode.png" width="72" alt="Xcode">
-  <img src="./assets/tiles/xctest.png" width="72" alt="XCTest">
+  <img src="./assets/tiles/ios-sdks.png" width="74" alt="iOS SDKs">
+  <img src="./assets/tiles/go.png" width="72" alt="Go">
+  <img src="./assets/tiles/cpp.png" width="72" alt="C++">
 </p>
 
 <details>
@@ -33,6 +33,7 @@
 **iOS & data**
 
 <p>
+  <img src="./assets/labels/swift-concurrency.png" width="135" alt="Swift Concurrency">
   <img src="./assets/labels/combine.png" width="81" alt="Combine">
   <img src="./assets/labels/urlsession.png" width="98" alt="URLSession">
   <img src="./assets/labels/core-data.png" width="87" alt="Core Data">
@@ -51,9 +52,11 @@
 **Build, testing & performance**
 
 <p>
+  <img src="./assets/labels/xcode.png" width="66" alt="Xcode">
   <img src="./assets/labels/github-actions.png" width="116" alt="GitHub Actions">
   <img src="./assets/labels/fastlane.png" width="75" alt="fastlane">
   <img src="./assets/labels/build-caching.png" width="107" alt="Build caching">
+  <img src="./assets/labels/xctest.png" width="71" alt="XCTest">
   <img src="./assets/labels/swift-testing.png" width="104" alt="Swift Testing">
   <img src="./assets/labels/instruments.png" width="98" alt="Instruments">
 </p>
