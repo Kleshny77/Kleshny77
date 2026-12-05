@@ -70,3 +70,12 @@
 </p>
 
 </details>
+
+## Selected projects
+
+| Project | What it does |
+| --- | --- |
+| [Lately](https://github.com/Kleshny77/lately) | Thesis project on personal health history. SwiftUI and Android clients, a shared history module, and a Go API. |
+| [CSTATI Warehouse](https://github.com/Kleshny77/cstatiWarehouse) | Distributed inventory and event reservations for a student organisation. Native iOS client and Go backend. |
+| [MyFinances](https://github.com/Kleshny77/MyFinances) | Personal finance coursework from Yandex Mobile Development School. UIKit, SwiftUI, and SwiftData. |
+| [RESTAPP](https://github.com/Kleshny77/RESTAPP) | Food-ordering iOS app built as a second-year course project. UIKit and Firebase. |
