@@ -3,6 +3,8 @@
   <img src="./assets/cover/moscow-sunset.png" width="100%" alt="Artem Samsonov — iOS Engineer. Moscow skyline at sunset.">
 </picture>
 
+[Русский](README.ru.md) · **English**
+
 <p>
   <img src="./assets/tiles/swift.png" width="72" alt="Swift">
   <img src="./assets/tiles/swiftui.png" width="72" alt="SwiftUI">
